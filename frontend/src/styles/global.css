@@ -178,8 +178,8 @@ Navbar
     display: flex;
     align-items: center;
     gap: 0.5rem;
-    background-color: rgba(255,255,255,0.15);
-    color: white;
+    background-color: rgba(255,255,255,0.55);
+    color: #275546;
     padding: 0.35rem 0.75rem;
     border-radius: 9999px;
     margin-right: 1rem;
@@ -189,7 +189,7 @@ Navbar
 }
 
 .nav_username span {
-    color: white;
+    color: #275546;
 }
 
 .nav_avatar {
